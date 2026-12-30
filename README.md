@@ -20,7 +20,7 @@ Exploratory Data Analysis of historical IPL ball-by-ball cricket data using Pyth
 11. Batter-wise and bowler-wise boundary analysis.
 12. Toss decisions versus match outcomes.
 ## Dataset
-IPL ball-by-ball cricket data (`ipl_ball_by_ball.csv`).
+IPL ball-by-ball cricket data (`https://drive.google.com/file/d/1OGBC6Woel6LolQvRLc2kuAoil-d6FPHp/view?usp=sharing`).
 ## Notebook
 EDA_Data_Analysis.ipynb`
 
