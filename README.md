@@ -19,7 +19,7 @@ Exploratory Data Analysis of historical IPL ball-by-ball cricket data using Pyth
 10. Season-wise total runs and boundary trends.
 11. Batter-wise and bowler-wise boundary analysis.
 12. Toss decisions versus match outcomes.
-    ##INSIGHTS
+## INSIGHTS
 - Dataset size: 288,226 ball-by-ball records across 34 original columns.
 - Duplicate records: 0 duplicates found.
 - Missing city values: 12,397 records (approximately 4.3%), handled during cleaning.
